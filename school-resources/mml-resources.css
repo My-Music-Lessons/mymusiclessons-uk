@@ -225,3 +225,35 @@
 .local-directory-ready .place-towns li:nth-child(3n+2) a{background:#fff1e7;border-color:#dec6b2}
 .local-directory-ready .place-towns li:nth-child(3n) a{background:#eaf2ee;border-color:#bfd2c3}
 .area-finder-panel .area-results li:nth-child(even) a{background:#edf4ee;border-color:#bfd2c3}
+
+/* Native same-origin page transitions keep the navigation steady while content settles. */
+@view-transition{navigation:auto}
+.website-editorial .website-nav{view-transition-name:mml-navigation}
+.website-editorial .place-main{view-transition-name:mml-content}
+::view-transition-group(mml-navigation){animation-duration:0s}
+::view-transition-old(mml-navigation){animation:none;opacity:0}
+::view-transition-new(mml-navigation){animation:none}
+::view-transition-old(mml-content){animation:mml-page-out 160ms ease-out both;mix-blend-mode:normal}
+::view-transition-new(mml-content){animation:mml-page-in 340ms cubic-bezier(.22,1,.36,1) both;mix-blend-mode:normal}
+::view-transition-old(root),::view-transition-new(root){animation-duration:220ms;mix-blend-mode:normal}
+@keyframes mml-page-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes mml-page-out{to{opacity:0;transform:translateY(-4px)}}
+@media(hover:hover) and (pointer:fine){
+ .website-editorial :is(.resource-directory-card,.product-resource-card){transition:transform .32s cubic-bezier(.22,1,.36,1),box-shadow .32s,border-color .32s}
+ .website-editorial :is(.resource-directory-card,.product-resource-card):hover{transform:translateY(-5px);box-shadow:0 20px 40px #130c1b24}
+ .website-editorial :is(.resource-directory-card,.product-resource-card,.product-links a) svg{transition:transform .3s cubic-bezier(.22,1,.36,1)}
+ .website-editorial :is(.resource-directory-card,.product-resource-card,.product-links a):hover svg{transform:translate(3px,-2px)}
+ .website-editorial .local-directory-ready .place-schools li{transition:box-shadow .3s,border-color .3s!important}
+ .website-editorial .local-directory-ready .place-schools li:hover{box-shadow:0 8px 18px #35213e12}
+}
+@media(prefers-reduced-motion:no-preference){
+ @supports(animation-timeline:view()){
+  .website-editorial :is(.mml-resource-promo,.mml-location-tools,.mml-resource-service){animation:mml-panel-settle linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+ }
+}
+@keyframes mml-panel-settle{from{transform:translateY(14px)}to{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){
+ @view-transition{navigation:none}
+ ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+ .website-editorial :is(.resource-directory-card,.product-resource-card,.product-links a) svg,.website-editorial :is(.resource-directory-card,.product-resource-card){transition:none!important;transform:none!important}
+}
