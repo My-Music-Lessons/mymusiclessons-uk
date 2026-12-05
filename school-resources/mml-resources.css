@@ -68,13 +68,6 @@
 @media print{.mml-resource-hero,.mml-resource-service,.mml-resource-promo{display:none!important}.mml-resources .planner-plan,.mml-resources .student-poster{box-shadow:none}.mml-resources .student-poster-header img{width:60px;height:70px}}
 
 .mml-resources .eyebrow{color:#6c4777}
-.website-editorial .mml-resource-promo{background:#e8dce8;border-color:#ccb7d2;color:#2b1933;box-shadow:0 18px 46px rgba(22,10,27,.14)}
-.website-editorial .mml-resource-promo h2{color:#2b1933}
-.website-editorial .mml-resource-promo p:not(.eyebrow){font-size:16px;line-height:1.7;color:#493b4e}
-.website-editorial .mml-resource-promo .eyebrow{color:#664071}
-.website-editorial .mml-resource-promo a{background:#fffafc;border-color:#bda3c8;color:#43234c;font-size:14px;transition:background-color .18s ease,border-color .18s ease,transform .18s ease}
-.website-editorial .mml-resource-promo a:hover{background:#f4eaf6;border-color:#755283;transform:translateY(-1px)}
-.website-editorial .mml-resource-promo a:focus-visible{outline:3px solid #a75c32;outline-offset:3px}
 .mml-resources .website-footer .eyebrow{color:#d8c1dd}
 .mml-resources .website-nav .website-logo-art{width:84px;height:96px;background:#35213e;border-radius:12px;padding:8px}
 .mml-resources .website-nav .website-logo-art img{width:68px;height:80px}
@@ -168,3 +161,33 @@
  .mml-resources .website-nav .website-logo-art{width:96px;height:106px}
  .mml-resources .public-nav.website-nav .brand img{width:96px;height:106px;flex:0 0 96px}
 }
+
+/* Shared plum / soft lilac palette, matched to the approved school toolkit panel. */
+.website-editorial{
+ --text:#f5edf8;--muted:#cdbdd4;--line:#ffffff26;
+ --ice:#e2cdeb;--rose:#c99ed2;--lilac:#e5d5ed;
+ --surface:#34203e;--raised:#422b4c;
+ --mml-panel:#e9deee;--mml-panel-ink:#35213e;--mml-panel-muted:#62516a;
+}
+.website-editorial .website-footer{--ice:#e2cdeb;--rose:#c99ed2}
+.website-editorial :is(.mml-resource-promo,.mml-resource-service,.mml-location-tools){
+ background:linear-gradient(125deg,#eee5f2,#e7daed);color:#35213e;border-color:#d6bfdf;
+ box-shadow:0 18px 48px #130c1b24,inset 0 1px 0 #ffffff80;
+}
+.website-editorial :is(.mml-resource-promo,.mml-resource-service,.mml-location-tools) h2{color:#35213e}
+.website-editorial :is(.mml-resource-promo,.mml-resource-service,.mml-location-tools) p{color:#62516a}
+.website-editorial :is(.mml-resource-promo,.mml-resource-service,.mml-location-tools) .eyebrow{color:#70447e}
+.website-editorial :is(.mml-resource-promo,.mml-resource-service) a,.website-editorial .mml-location-tools>nav>a{background:#fffbff;border-color:#cdb2da;color:#55305f;box-shadow:0 2px 5px #35213e05;transition:background .24s,border-color .24s,box-shadow .24s,transform .24s}
+.website-editorial :is(.mml-resource-promo,.mml-resource-service) a:hover,.website-editorial .mml-location-tools>nav>a:hover{background:#f8f0fb;border-color:#9970aa;box-shadow:0 8px 18px #35213e0d;transform:translateY(-2px)}
+.website-editorial .place-enquiry-form :is(input:not([type=checkbox]):not([type=hidden]),select,textarea){background:#fffaff;color:#35213e;border-color:#b99bc6;border-radius:10px;accent-color:#754482}
+.website-editorial .place-enquiry-form :is(input,select,textarea):focus-visible{outline:3px solid #d5b9e3;outline-offset:3px}
+.website-editorial .place-enquiry-form :is(input,textarea)::placeholder{color:#79667f}
+.website-editorial .place-figures dd{color:#e2cdeb;text-shadow:0 0 24px #d9bee21a;animation:none}
+.website-editorial .place-nearby a:hover,.website-editorial .place-towns a:hover{background:#e5c8ed0b;border-color:#c99ed278}
+.website-editorial .website-footer .eyebrow{color:#d9c4e3}
+.mml-resources .resource-directory-card:nth-child(3n+2){background:#eee3f3}
+.mml-resources .resource-directory-card:nth-child(3n){background:#e5d8ec}
+.mml-resources :is(.resource-directory-card,.product-resource-card,.product-setup-card,.product-card){border-color:#d6c2df}
+.mml-resources :is(.resource-directory-card,.product-resource-card,.product-setup-card,.product-card) :is(h2,h3){color:#35213e}
+.mml-resources .mml-resource-hero-note{background:linear-gradient(145deg,#eee4f1,#e4d4eb);border-color:#d0b7dc;box-shadow:0 18px 44px #130c1b20}
+@media(prefers-reduced-motion:reduce){.website-editorial :is(.mml-resource-promo,.mml-resource-service,.mml-location-tools) a{transition:none;transform:none}}
