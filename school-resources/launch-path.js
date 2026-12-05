@@ -31,7 +31,8 @@ if (root) {
         number.setAttribute("aria-hidden", "true");
         const body = node("div"), heading = node("h4"), link = node("a", step.title);
         link.href = step.href;
-        const arrow = node("span", " ↗");
+        const arrow = node("span");
+        arrow.innerHTML = '<svg class="mml-design-icon" data-mml-icon="external" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/school-resources/public-icons.svg?v=58d17e2bfb9b#external"></use></svg>';
         arrow.setAttribute("aria-hidden", "true");
         link.append(arrow);
         heading.append(link);

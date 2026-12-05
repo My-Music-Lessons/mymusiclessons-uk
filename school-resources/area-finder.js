@@ -22,7 +22,9 @@
     status.textContent = matches.length ? `${matches.length} matching areas${matches.length > 8 ? '. Showing the first 8; keep typing to narrow your search.' : '.'}` : 'No matching area yet. Try a nearby town or browse by region below.';
     for (const entry of matches.slice(0,8)) {
       const li = document.createElement('li'), a = document.createElement('a'), name = document.createElement('strong'), detail = document.createElement('span'), arrow = document.createElement('span');
-      a.href = entry.href; name.textContent = entry.name; detail.textContent = entry.detail; arrow.textContent = '↗'; arrow.setAttribute('aria-hidden','true');
+      a.href = entry.href; name.textContent = entry.name; detail.textContent = entry.detail;
+      arrow.innerHTML = '<svg class="mml-design-icon" data-mml-icon="external" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/school-resources/public-icons.svg?v=58d17e2bfb9b#external"></use></svg>';
+      arrow.setAttribute('aria-hidden','true');
       a.append(name,detail,arrow); li.append(a); results.append(li);
     }
   };
