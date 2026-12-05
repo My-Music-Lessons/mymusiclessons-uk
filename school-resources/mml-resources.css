@@ -191,3 +191,37 @@
 .mml-resources :is(.resource-directory-card,.product-resource-card,.product-setup-card,.product-card) :is(h2,h3){color:#35213e}
 .mml-resources .mml-resource-hero-note{background:linear-gradient(145deg,#eee4f1,#e4d4eb);border-color:#d0b7dc;box-shadow:0 18px 44px #130c1b20}
 @media(prefers-reduced-motion:reduce){.website-editorial :is(.mml-resource-promo,.mml-resource-service,.mml-location-tools) a{transition:none;transform:none}}
+
+/* Complementary colourways: purple anchors the brand; useful sections get their own warmth. */
+.website-editorial{--mml-blush:#f3dce5;--mml-apricot:#f5dfca;--mml-sage:#dfeadf;--mml-sky:#dce8f1;--mml-lilac:#e9deee}
+.website-editorial .website-benefits>article:nth-child(4n+1)>svg{color:#eabbd0}
+.website-editorial .website-benefits>article:nth-child(4n+2)>svg{color:#bad9c6}
+.website-editorial .website-benefits>article:nth-child(4n+3)>svg{color:#bcd9ed}
+.website-editorial .website-benefits>article:nth-child(4n)>svg{color:#efd0ab}
+.website-editorial .place-figures dl>div:nth-child(4n+2) dd{color:#bedbc9}
+.website-editorial .place-figures dl>div:nth-child(4n+3) dd{color:#f0cba7}
+.website-editorial .place-figures dl>div:nth-child(4n) dd{color:#c1dcec}
+.website-editorial .mml-location-tools>nav>a:nth-child(3n+2){background:#edf5ed;border-color:#b5cdbb}
+.website-editorial .mml-location-tools>nav>a:nth-child(3n){background:#fff1e5;border-color:#dfc3a8}
+.website-editorial .mml-resource-promo>div:last-child>a:nth-child(3n+2){background:#edf5ed;border-color:#b5cdbb}
+.website-editorial .mml-resource-promo>div:last-child>a:nth-child(3n){background:#fff0e9;border-color:#dfbfaf}
+.website-editorial .place-invite-card:nth-child(2){background:linear-gradient(130deg,#dfeadf,#ebf2e9);border-color:#a9c0ae;color:#354b3c}
+.website-editorial .place-invite-card:nth-child(2) :is(p,li,span){color:#354b3c}
+.website-editorial.mml-resources :is(.resource-directory-card,.product-resource-card):nth-child(4n+1){background:#eee3f3;border-color:#d2bcde}
+.website-editorial.mml-resources :is(.resource-directory-card,.product-resource-card):nth-child(4n+2){background:#e4eee4;border-color:#bbd0be}
+.website-editorial.mml-resources :is(.resource-directory-card,.product-resource-card):nth-child(4n+3){background:#fae5d4;border-color:#dfc2a8}
+.website-editorial.mml-resources :is(.resource-directory-card,.product-resource-card):nth-child(4n){background:#e2ecf4;border-color:#b9cddd}
+.website-editorial.mml-resources :is(.resource-directory-card,.product-resource-card)[href*="diary"]{background:#e4eee4;border-color:#bbd0be}
+.website-editorial.mml-resources :is(.resource-directory-card,.product-resource-card)[href*="budget"]{background:#fae5d4;border-color:#dfc2a8}
+.website-editorial.mml-resources :is(.resource-directory-card,.product-resource-card)[href*="poster"]{background:#f4dfe8;border-color:#dcb7c7}
+.website-editorial.mml-resources :is(.resource-directory-card,.product-resource-card)[href*="guides/"]{background:#e2ecf4;border-color:#b9cddd}
+.website-editorial.mml-resources .product-cards>.product-card:nth-child(3n+2){background:#fae8d9;border-color:#dfc7b3}
+.website-editorial.mml-resources .product-cards>.product-card:nth-child(3n){background:#e6efe7;border-color:#bdd0bf}
+.website-editorial.mml-resources:has(.diary-workspace) .mml-resource-hero-note{background:linear-gradient(145deg,#e7efe4,#d4e4d9);border-color:#b2cab8}
+.website-editorial.mml-resources:has(.student-poster-workspace) .mml-resource-hero-note{background:linear-gradient(145deg,#f4e4ec,#edd3df);border-color:#d9b7c8}
+.website-editorial.mml-resources:has(.planner-workshop) .mml-resource-hero-note{background:linear-gradient(145deg,#f8eadc,#efdbc7);border-color:#ddc0a4}
+.local-directory-ready .place-schools li:nth-child(3n+2){background:#fff3e8;border-color:#dec6b2!important}
+.local-directory-ready .place-schools li:nth-child(3n){background:#edf4ee;border-color:#bfd2c3!important}
+.local-directory-ready .place-towns li:nth-child(3n+2) a{background:#fff1e7;border-color:#dec6b2}
+.local-directory-ready .place-towns li:nth-child(3n) a{background:#eaf2ee;border-color:#bfd2c3}
+.area-finder-panel .area-results li:nth-child(even) a{background:#edf4ee;border-color:#bfd2c3}
